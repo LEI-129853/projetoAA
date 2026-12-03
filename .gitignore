@@ -1,0 +1,13 @@
+# .env, .env_daniel e .env_dinis vão para o repositório (privado)
+
+# dados gerados pelo agente (memória + índice Chroma)
+agent_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# entrega
+*.zip

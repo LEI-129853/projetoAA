@@ -1,0 +1,8 @@
+langchain-core
+langchain-ollama
+langchain-tavily
+langchain-text-splitters
+langgraph
+chromadb
+python-dotenv
+requests
