@@ -11,3 +11,9 @@ venv/
 
 # entrega
 *.zip
+
+# testes
+tests/_data/
+tests/_docs/
+tests/_vazia/
+tests/resultado_testes.txt
